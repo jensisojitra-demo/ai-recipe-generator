@@ -1,0 +1,178 @@
+/* Modern Attractive CSS for ChefGPT Clone */
+:root {
+  --bg: #0e0f11;
+  --card: #1a1d21;
+  --accent: #14e890;
+  --accent-dark: #0fb978;
+  --text: #e4e6eb;
+  --muted: #9ca3af;
+}
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+body, html {
+  height: 100%;
+  
+  color: var(--text);
+}
+
+.center-card {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+.card {
+  width: 420px;
+  background: rgba(26, 29, 33, 0.9);
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.7);
+  border: 1px solid rgba(255,255,255,0.05);
+  animation: fadeIn 0.5s ease-in-out;
+}
+.card h2, .card h3 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.accent { color: var(--accent); }
+input, select, textarea {
+  background: #101215;
+  border: 1px solid #2a2d33;
+  padding: 14px 16px;
+  border-radius: 10px;
+  color: var(--text);
+  font-size: 15px;
+  margin-bottom: 16px;
+  width: 100%;
+  transition: border 0.2s, background 0.2s;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+  background: #16191e;
+}
+.primary {
+  display: inline-block;
+  background: var(--accent);
+  color: #042d1b;
+  font-weight: 600;
+  text-align: center;
+  padding: 14px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  margin-top: 8px;
+}
+.primary:hover {
+  background: var(--accent-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(20,232,144,0.4);
+}
+.error {
+  background: #3b1f1f;
+  color: #ffbaba;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+.topnav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 60px;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  color: var(--text);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+.sidebar {
+  position: fixed;
+  top: 60px; left: 0; bottom: 0;
+  width: 200px;
+  background: #141619;
+  padding-top: 20px;
+  border-right: 1px solid #222;
+}
+.sidebar ul { list-style: none; }
+.sidebar li { margin-bottom: 8px; }
+.sidebar a {
+  display: block;
+  padding: 12px 18px;
+  color: var(--muted);
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+.sidebar a.active, .sidebar a:hover {
+  background: var(--accent);
+  color: #042d1b;
+}
+.content {
+  margin-left: 220px;
+  padding: 80px 30px 30px;
+  min-height: 100vh;
+}
+.recipe-card {
+  border: 1px solid #2c2f35;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+  background: #1c1f24;
+  transition: transform 0.2s;
+}
+.recipe-card:hover { transform: translateY(-2px); }
+@media(max-width: 768px) {
+  .sidebar { display: none; }
+  .content { margin-left: 0; padding: 80px 16px; }
+  .card { width: 100%; max-width: 380px; }
+}
+@keyframes fadeIn { from {opacity:0; transform: translateY(10px);} to {opacity:1; transform: translateY(0);} }
+
+body, html {
+  margin: 0; padding: 0; height: 100%; width: 100%;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+.video-bg {
+  position: fixed; top: 0; left: 0; min-width: 100%; min-height: 100%;
+  z-index: -1; object-fit: cover;
+}
+.glass-container {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.37);
+  max-width: 400px;
+  margin: auto;
+  margin-top: 10%;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #00ffcc;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover { background: #00ffaa; }
+nav {
+  text-align: center; margin: 20px;
+}
+nav a {
+  color: white; text-decoration: none; margin: 0 15px;
+  font-weight: bold;
+}
